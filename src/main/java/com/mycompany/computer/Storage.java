@@ -8,7 +8,7 @@ package com.mycompany.computer;
  *
  * @author mansor
  */
-public class Storage {
+public abstract class Storage {
     private int Capacity;
 private int UCapacity=0;
 private String username;
@@ -95,4 +95,6 @@ public void amemory()
         System.out.println("capacity is :"+Capacity+" GB");
         System.out.println("used memory is :" + (UCapacity)+" GB");
     }
+    public abstract void readData();
+    public abstract void writeData();
 }

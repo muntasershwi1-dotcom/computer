@@ -1,5 +1,10 @@
+com\mycompany\computer\SSD.class
 com\mycompany\computer\Ram.class
 com\mycompany\computer\Storage.class
+com\mycompany\computer\HDD.class
+com\mycompany\computer\Keyboard.class
+com\mycompany\computer\Cpu.class
+com\mycompany\computer\Printer.class
+com\mycompany\computer\Connectable.class
 com\mycompany\computer\Computer.class
 com\mycompany\computer\p1.class
-com\mycompany\computer\Cpu.class
